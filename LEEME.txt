@@ -1,0 +1,31 @@
+PLANICIE YAUCA DEL ROSARIO — MAPA INTERACTIVO Y COTIZADOR
+
+ENTREGA LOCAL / USO INTERNO
+
+1. Abra Planicie_Yauca_mapa_interactivo.html con Chrome, Edge o Firefox.
+2. Use el buscador, filtros y clic en los puntos del mapa o en la lista de lotes.
+3. En la ficha, elija contado o 12/18/24 cuotas y ajuste la inicial.
+4. Use Imprimir / guardar PDF para preparar una cotización referencial.
+5. El inventario completo está también en JSON y CSV, con precios del Excel.
+
+FUENTES EXACTAS DE GOOGLE DRIVE
+Plano técnico: agosto de 2026.
+https://drive.google.com/file/d/1XIJ4idqc9LCtDOR1YExqORGw0NnWNdWB/view
+Lista de precios: octubre de 2026.
+https://docs.google.com/spreadsheets/d/13BIkFslyq1A3TE-pOMFdTWxfRaGlamg0/edit
+Manual de marca: https://drive.google.com/file/d/1DS2_uXMeb_1HUE6Cv3k7H0yvbx9uPpjn/view
+
+NOTAS DE PRECISIÓN
+- Se cruzaron las 204 etiquetas del plano con los 204 registros del Excel por manzana + lote.
+- La imagen del plano es la del PDF técnico; se giró 90 grados y se recortó a la zona de lotización.
+- Los puntos interactivos están anclados en las etiquetas originales, no representan nuevos linderos digitales.
+- 5 lotes figuran vendidos. Los 199 lotes restantes no tienen estado en la lista, NO se certifica disponibilidad.
+- El archivo tiene lotes desde S/ 8,900; confirmar vigencia y condiciones comerciales.
+- El precio 12 cuotas coincide con el contado y tiene el rótulo 'sin interés' en el Excel.
+- Para 18 y 24 cuotas, los totales suben según la lista.
+- En la simulación se ajusta la cuota mensual matemáticamente al modificar la inicial, sin prometer condiciones contractuales.
+- No incluye gastos notariales, registrales, bancarios, reserva o comisiones no sustentadas.
+- No se envían datos del cliente a ningún servidor ni se modifica Google Drive.
+- Para información vigente de ventas, verificar con el área comercial.
+
+Esta página HTML es autocontenida: no necesita instalación ni conexión para mostrar los datos.

@@ -6,7 +6,7 @@ ENTREGA LOCAL / USO INTERNO
 2. Use el buscador, filtros y clic en los puntos del mapa o en la lista de lotes.
 3. En la ficha, elija contado o 12/18/24 cuotas y ajuste la inicial.
 4. Use Imprimir / guardar PDF para preparar una cotización referencial.
-5. El inventario completo está también en JSON y CSV, con precios del Excel.
+5. El inventario completo está también en JSON y CSV, con los precios actualizados del cotizador.
 
 FUENTES EXACTAS DE GOOGLE DRIVE
 Plano técnico: agosto de 2026.
@@ -20,12 +20,19 @@ NOTAS DE PRECISIÓN
 - La imagen del plano es la del PDF técnico; se giró 90 grados y se recortó a la zona de lotización.
 - Los puntos interactivos están anclados en las etiquetas originales, no representan nuevos linderos digitales.
 - 5 lotes figuran vendidos. Los 199 lotes restantes no tienen estado en la lista, NO se certifica disponibilidad.
-- El archivo tiene lotes desde S/ 8,900; confirmar vigencia y condiciones comerciales.
-- El precio 12 cuotas coincide con el contado y tiene el rótulo 'sin interés' en el Excel.
-- Para 18 y 24 cuotas, los totales suben según la lista.
+- El archivo actualizado tiene lotes desde S/ 10,900; confirmar vigencia y condiciones comerciales.
+- El precio a 12 cuotas coincide con el contado actualizado y conserva el rótulo 'sin interés' en el Excel.
+- Para 18 y 24 cuotas se conservan los recargos originales sobre el precio de contado actualizado.
 - En la simulación se ajusta la cuota mensual matemáticamente al modificar la inicial, sin prometer condiciones contractuales.
 - No incluye gastos notariales, registrales, bancarios, reserva o comisiones no sustentadas.
 - No se envían datos del cliente a ningún servidor ni se modifica Google Drive.
 - Para información vigente de ventas, verificar con el área comercial.
 
 Esta página HTML es autocontenida: no necesita instalación ni conexión para mostrar los datos.
+
+ACTUALIZACIÓN DE PRECIOS — 05/12/2026
+- Se aumentaron S/ 2,000 a los precios de contado y a cada total por plazo de los 29 lotes de 120 m² que figuraban a S/ 8,900.
+- Lotes: D-36; E-02 a E-15; F-16 a F-23; F-32 a F-37.
+- Nuevos totales: contado y 12 cuotas S/ 10,900; 18 cuotas S/ 11,900; 24 cuotas S/ 12,900.
+- Inicial mínima S/ 2,000; 24% referencial S/ 2,616. Cuotas con inicial mínima: 12 meses S/ 741.67; 18 meses S/ 550.00; 24 meses S/ 454.17.
+- Los otros 175 lotes conservan sus valores. Los documentos fuente de Google Drive no fueron modificados.
